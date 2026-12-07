@@ -191,3 +191,25 @@ footer.site a{color:#fff}
   .subnav,.stepnav{position:static}
 }
 .panel h2 + .convenings{margin-top:0}
+
+/* Header search (submits to the real ai.cccco.edu search) */
+header.site nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.search{display:flex;gap:6px}
+.search input{min-height:40px;width:150px;border:1px solid rgba(255,255,255,.7);border-radius:6px;padding:0 10px;background:#fff;font:15px inherit;font-family:inherit;color:var(--ink)}
+.search button{min-height:40px;padding:0 12px;border:1px solid #fff;background:transparent;color:#fff;border-radius:6px;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.proto .notes-link{margin-left:auto}
+
+/* Existing vs new markers (Option B) */
+.existing .tag,.new-block > .tag{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.band:has(> .wrap > .existing:only-child){padding:28px 0}
+.band:has(.new-block) .existing{margin-bottom:32px}
+.new-block{border-left:4px solid var(--blue);padding-left:28px}
+.tag.new{color:var(--blue)}
+.note.flush{margin-top:0}
+
+/* Build notes */
+pre.code{background:#1A202C;color:#EDF2F7;padding:20px;border-radius:var(--radius);overflow-x:auto;font-size:14px;line-height:1.5;margin-top:24px}
+.bullets{margin:24px 0 0;padding-left:1.2rem;display:grid;gap:10px}
+table.plan{min-width:640px}.plan tbody th{width:28%}
+@media (max-width:760px){header.site nav{align-items:stretch}.search input{flex:1}.new-block{padding-left:16px}.proto .notes-link{margin-left:0}}
+.note h2.h3{font-size:21px;margin:0 0 8px}
